@@ -2,36 +2,37 @@
  "chains": {
   "Arbitrum": {
    "fehler": 0,
-   "letzter_block": 529377009,
+   "letzter_block": 529378172,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Avalanche": {
    "fehler": 0,
-   "letzter_block": 101966869,
+   "letzter_block": 101967175,
    "log_schritt": 2500,
    "nfts": {}
   },
   "BNB Chain": {
    "fehler": 0,
-   "letzter_block": 136951739,
+   "letzter_block": 136952481,
    "nfts": {}
   },
   "Base": {
-   "fehler": 0,
-   "letzter_block": 65016339,
+   "fehler": 1,
+   "letzter_block": 65017539,
+   "letzter_fehler": "Base: keine Antwort (https://base.llamarpc.com: HTTP Error 525: <none>)",
    "log_schritt": 50,
    "nfts": {}
   },
   "OP Mainnet": {
    "fehler": 0,
-   "letzter_block": 160297432,
+   "letzter_block": 160297582,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Robinhood": {
    "fehler": 0,
-   "letzter_block": 127961864,
+   "letzter_block": 127964766,
    "log_schritt": 5000,
    "nfts": {}
   }
