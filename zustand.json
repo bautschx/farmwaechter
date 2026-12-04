@@ -2,37 +2,36 @@
  "chains": {
   "Arbitrum": {
    "fehler": 0,
-   "letzter_block": 529938566,
+   "letzter_block": 529939252,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Avalanche": {
    "fehler": 0,
-   "letzter_block": 102137250,
+   "letzter_block": 102137423,
    "log_schritt": 2500,
    "nfts": {}
   },
   "BNB Chain": {
    "fehler": 0,
-   "letzter_block": 137285645,
+   "letzter_block": 137286041,
    "nfts": {}
   },
   "Base": {
    "fehler": 0,
-   "letzter_block": 65769825,
+   "letzter_block": 65770783,
    "log_schritt": 50,
    "nfts": {}
   },
   "OP Mainnet": {
    "fehler": 0,
-   "letzter_block": 160372785,
+   "letzter_block": 160372877,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Robinhood": {
-   "fehler": 1,
-   "letzter_block": 129404428,
-   "letzter_fehler": "Robinhood: keine Antwort (https://rpc.mainnet.chain.robinhood.com: HTTP Error 521: <none>)",
+   "fehler": 0,
+   "letzter_block": 129410250,
    "log_schritt": 5000,
    "nfts": {}
   }
