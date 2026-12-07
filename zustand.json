@@ -2,37 +2,36 @@
  "chains": {
   "Arbitrum": {
    "fehler": 0,
-   "letzter_block": 530935817,
+   "letzter_block": 530936887,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Avalanche": {
    "fehler": 0,
-   "letzter_block": 102430429,
+   "letzter_block": 102430720,
    "log_schritt": 2500,
    "nfts": {}
   },
   "BNB Chain": {
    "fehler": 0,
-   "letzter_block": 137856538,
+   "letzter_block": 137857204,
    "nfts": {}
   },
   "Base": {
    "fehler": 0,
-   "letzter_block": 67059339,
+   "letzter_block": 67060836,
    "log_schritt": 50,
    "nfts": {}
   },
   "OP Mainnet": {
    "fehler": 0,
-   "letzter_block": 160501732,
+   "letzter_block": 160501882,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Robinhood": {
-   "fehler": 2,
-   "letzter_block": 131833071,
-   "letzter_fehler": "Robinhood: keine Antwort (https://rpc.mainnet.chain.robinhood.com: HTTP Error 429: Too Many Requests)",
+   "fehler": 0,
+   "letzter_block": 131836101,
    "log_schritt": 5000,
    "nfts": {}
   }
