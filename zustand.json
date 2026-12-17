@@ -2,36 +2,36 @@
  "chains": {
   "Arbitrum": {
    "fehler": 0,
-   "letzter_block": 534054633,
+   "letzter_block": 534055811,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Avalanche": {
    "fehler": 0,
-   "letzter_block": 103333828,
+   "letzter_block": 103334181,
    "log_schritt": 2500,
    "nfts": {}
   },
   "BNB Chain": {
    "fehler": 0,
-   "letzter_block": 139812915,
+   "letzter_block": 139813670,
    "nfts": {}
   },
   "Base": {
    "fehler": 0,
-   "letzter_block": 71464810,
+   "letzter_block": 71466511,
    "log_schritt": 50,
    "nfts": {}
   },
   "OP Mainnet": {
    "fehler": 0,
-   "letzter_block": 160942280,
+   "letzter_block": 160942450,
    "log_schritt": 5000,
    "nfts": {}
   },
   "Robinhood": {
    "fehler": 0,
-   "letzter_block": 140058931,
+   "letzter_block": 140061919,
    "log_schritt": 5000,
    "nfts": {}
   }
